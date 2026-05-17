@@ -1,0 +1,51 @@
+{
+  "name": "scaffoldx-cli",
+  "version": "1.0.0",
+  "description": "🚀 Ultimate project scaffolding CLI — generate production-ready starter code for React, Next.js, Express, FastAPI, Chrome Extensions, CLI tools, Landing Pages, Discord bots, and Electron apps in seconds",
+  "main": "index.js",
+  "bin": {
+    "scaffoldx": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "scaffold",
+    "scaffolding",
+    "cli",
+    "boilerplate",
+    "project-generator",
+    "code-generator",
+    "starter-template",
+    "react",
+    "nextjs",
+    "express",
+    "fastapi",
+    "chrome-extension",
+    "discord-bot",
+    "electron",
+    "landing-page",
+    "developer-tools",
+    "npx"
+  ],
+  "author": "ScaffoldX Team",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scaffoldx/scaffoldx"
+  },
+  "homepage": "https://github.com/scaffoldx/scaffoldx#readme",
+  "bugs": {
+    "url": "https://github.com/scaffoldx/scaffoldx/issues"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "package.json"
+  ]
+}
