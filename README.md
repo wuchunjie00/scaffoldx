@@ -55,3 +55,15 @@ If this project saves you time, consider [buying me a coffee](https://ko-fi.com/
 ## 📄 License
 
 MIT © [wuchunjie00](https://github.com/wuchunjie00)
+
+---
+
+## 🛠️ From the Same Developer
+
+- [**dotguard**](https://github.com/wuchunjie00/dotguard) — Catch hardcoded secrets before they leak
+- [**gitpulse**](https://github.com/wuchunjie00/gitpulse) — Git analytics: hotspots, velocity, team insights
+- [**snippetx**](https://github.com/wuchunjie00/snippetx) — CLI snippet manager: tag, search, reuse
+
+**Install all 4:** `npm i -g scaffoldx-cli @wuchunjie/dotguard @wuchunjie/gitpulse @wuchunjie/snippetx`
+
+☕ [Ko-fi](https://ko-fi.com/wuchunjie) | 📝 [Dev.to](https://dev.to/ke_jia_24bb2f9f84f14f728a) | 💬 [Discussions](https://github.com/wuchunjie00/scaffoldx/discussions)
